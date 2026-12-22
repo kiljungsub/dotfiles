@@ -33,7 +33,7 @@ devcontainer dotfiles repository. It:
 2. Installs [`cargo-binstall`](https://github.com/cargo-bins/cargo-binstall)
    when `cargo` is available, unless it's already installed. It downloads
    prebuilt binaries instead of compiling them
-3. Installs the latest Neovim release to `~/.local/nvim` (linked from
+3. Installs the `stable` Neovim release to `~/.local/nvim` (linked from
    `~/.local/bin/nvim`)
 4. Installs `tree-sitter-cli` with `cargo-binstall` if available, otherwise
    with `npm`

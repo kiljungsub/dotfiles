@@ -35,7 +35,7 @@ install_neovim() {
   esac
 
   local asset="nvim-linux-${arch}.tar.gz"
-  local url="https://github.com/neovim/neovim/releases/latest/download/${asset}"
+  local url="https://github.com/neovim/neovim/releases/download/stable/${asset}"
   local tmp_dir
   tmp_dir="$(mktemp -d)"
 
